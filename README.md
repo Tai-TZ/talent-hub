@@ -1,3 +1,5 @@
+<a href="https://taithanh.ai20k.cloud/vi/projects/talent-hub"><img src=".github/readme/portfolio-card.webp" width="100%" alt="Talent Hub: Nền tảng multi-tenant cho tuyển sinh và chất lượng đào tạo, nơi AI sàng lọc hồ sơ bằng bằng chứng kiểm chứng được. Bấm để xem case study đầy đủ trên portfolio của Nguyễn Thành Tài."></a>
+
 <div align="center">
 
 # Talent Hub
